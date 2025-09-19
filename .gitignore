@@ -1,0 +1,7 @@
+.env
+extractions/
+vector_store/cache/
+faiss/
+ann/
+__pycache__/
+.DS_Store
