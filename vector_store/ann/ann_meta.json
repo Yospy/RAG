@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "space": "cosine",
+  "dims": 1536,
+  "size": 37,
+  "m": 32,
+  "ef_construction": 400,
+  "ef_search": 128,
+  "max_elements": 87,
+  "min_size": 20,
+  "created_at": "2025-09-19T12:26:55Z"
+}

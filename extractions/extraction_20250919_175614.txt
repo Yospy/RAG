@@ -1,0 +1,53 @@
+**Yash Wadgave**  
+- **Contact**: yashwadgave1008@gmail.com  
+- **LinkedIn**: [LinkedIn Profile](https://www.linkedin.com)  
+- **GitHub**: [GitHub Profile](https://www.github.com)  
+- **Portfolio**: [Portfolio Link](https://www.portfolio.com)  
+
+**EDUCATION**  
+- **DKTE Institute of Textile and Engineering**, Ichalkaranji, MH  
+  - Bachelor of Engineering (Feb 2021 - July 2024)  
+  - Major: Computer Science and Artificial Intelligence  
+  - Relevant Coursework: DSA, ML, DL, Backend, DevOps, Databases  
+
+**WORK EXPERIENCE**  
+- **Tisac AI Technologies Pvt Ltd**, Bengaluru, KA  
+  - **Role**: Founder/CTO (May 2023 – Aug 2025)  
+  - **Technologies**: Python, Docker, AWS (EC2, ECS, ECR), Azure (Foundry, VM, OpenAI), LLMs  
+  - **Responsibilities**:  
+    - Developed data labeling software for RLHF and RLAIF.  
+    - Pivoted to create a dev tool for enterprise AI model training and deployment.  
+    - Worked on a Customer Support platform for Slack, automating ticket creation.  
+    - Engaged in enterprise sales, product development, and management.  
+  - **Accomplishments**:  
+    - Gained user adoption for AI-driven workflow automation.  
+    - Accepted into Microsoft for Startups ($25K credits), AWS Startups, and Google for Startups.  
+
+- **TruBoard Partners**, Mumbai, MH  
+  - **Role**: Data Science Intern (Oct 2022 – Dec 2022)  
+  - **Technologies**: Python, Sci-kit Learn, Azure  
+  - **Responsibilities**:  
+    - Built a solar power prediction model using historical data.  
+    - Developed a text extraction system for loan documents using Microsoft Form Recogniser API.  
+
+**PROJECTS**  
+- **Browser-based AI Agent**  
+  - **Technologies**: Python, LangChain, LangGraph, Docker, EC2, GitHub Actions  
+  - Developed an AI agent for Email and Calendar integration to enhance productivity.  
+
+- **AI Code Reviewer Platform**  
+  - **Technologies**: Python, GitHub API, OpenAI, AWS EC2, Amplify, NextJS  
+  - Created a platform for reviewing PRs, reducing review time by 40% and bugs by 50%.  
+
+- **Slack Customer Support Platform**  
+  - **Technologies**: Python, Slack API, Postmark, OpenAI, Azure OpenAI  
+  - Built a system for automatic issue tracking and ticket creation in Slack.  
+
+- **AI Development Platform**  
+  - **Technologies**: Azure AI Foundry, Azure VM, Python, Docker, NodeJS  
+  - Developed a platform for training and deploying LLMs on various infrastructures.  
+
+**ADDITIONAL SKILLS**  
+- **Programming & Frameworks**: Python, Flask, TensorFlow, Scikit-learn, LangChain, LangGraph  
+- **Cloud & DevOps**: AWS, Azure, GCP, Docker, Nginx, Prometheus, GitHub Actions, MongoDB, Supabase, Postman  
+- **Specialized Knowledge**: Data Engineering/Pipelines, Retrieval Augmented Generation (RAG)

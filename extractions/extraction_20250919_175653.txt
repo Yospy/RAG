@@ -1,0 +1,42 @@
+### Summary of "The State of AI in FP&A: What’s Working, What’s Next"
+
+#### Roles and Responsibilities
+- **Finance Teams**: Experimenting and automating processes with AI tools.
+- **CFOs and Finance Leaders**: Benchmarking AI adoption and leading strategic changes.
+
+#### Key Insights
+- **AI Adoption**: 79% of FP&A teams use AI tools, primarily for quick wins; transformative use cases are rare.
+- **Sentiment Shift**: 90% of finance professionals are curious or optimistic about AI, but 95% spent less than 10 hours learning to use it last month.
+- **Efficiency vs. Decision-Making**: AI is improving speed but not necessarily enhancing decision quality.
+- **Emerging Roles**: Future FP&A teams may include AI analysts and systems experts, indicating a shift in team structures.
+- **Governance Gap**: Only 28% of organizations have formal AI usage policies, leading to compliance and privacy concerns.
+
+#### Accomplishments
+- Conducted a survey in July 2025 with responses from 258 FP&A professionals to gather real-world insights on AI usage.
+
+#### Notable Trends
+1. **Sentiment Shift**: Increased curiosity and excitement about AI among finance professionals.
+2. **AI in Action**: Predominantly tactical use cases, such as report writing and Excel automation.
+3. **Tools Behind the Trend**: Dominance of LLMs (e.g., ChatGPT, Microsoft Copilot) in current AI applications.
+4. **Skills of the Future**: Emphasis on data storytelling, modeling, and technical fluency (Python/SQL).
+5. **Upskilling Investment**: Majority of finance professionals are informally upskilling, driven by curiosity rather than mandates.
+6. **Redefining FP&A Roles**: AI reshapes roles, with a focus on strategic decision-making and cross-functional collaboration.
+7. **Governance Gap**: Significant risks due to lack of formal AI policies and guidelines.
+
+#### Skills and Competencies
+- **Critical Skills for FP&A Professionals**:
+  - Data storytelling and communication (100%)
+  - Modeling and analytics (87%)
+  - Finance business partnering (65%)
+  - Technical automation skills (39%)
+  - Prompt engineering (33%)
+
+#### Recommendations for Finance Leaders
+- Treat AI as a team capability, not just a personal skill.
+- Formalize governance policies for AI usage.
+- Lead the narrative around AI adoption and its strategic implications.
+- Hire for emerging roles that blend finance and technical expertise.
+- Encourage experimentation with AI use cases to drive efficiency and innovation.
+
+#### Conclusion
+AI is not replacing finance roles but is redefining them, creating opportunities for finance leaders who embrace AI to enhance their strategic capabilities.
